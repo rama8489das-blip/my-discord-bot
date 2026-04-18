@@ -1,0 +1,19 @@
+{
+  "name": "pro-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot hosted on Railway",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "minecraft-server-util": "^5.4.4",
+    "ms": "^2.1.3"
+  }
+}
+
